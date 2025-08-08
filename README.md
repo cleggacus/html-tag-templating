@@ -52,3 +52,6 @@ extern(`
 `)
 `````
 
+`output`
+
+![output image](https://i.imgur.com/j8V20hL.png)
