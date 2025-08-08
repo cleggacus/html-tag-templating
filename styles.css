@@ -1,0 +1,37 @@
+* {
+    box-sizing: border-box;
+}
+
+.people {
+    display: flex;
+    gap: 1em;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 1rem;
+}
+
+.person {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    border: 1px solid #000;
+    border-radius: 1rem;
+    width: 100%;
+    max-width: 15rem;
+    padding: 2rem;
+}
+
+.person h1,
+.person p {
+    text-align: center;
+    margin: 0;
+}
+
+.green {
+    color: #0a0;
+}
+
+.red {
+    color: #a00;
+}

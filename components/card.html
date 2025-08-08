@@ -1,0 +1,15 @@
+extern(`
+<component name="card">
+    <div class="person">
+        <h1>#{name} - #{age}</h1>
+
+        <if condition="age < 18">
+            <p class="red">Not Allowed Alcohol</p>
+        </if>
+
+        <if condition="age >= 18">
+            <p class="green">Allowed Alcohol</p>
+        </if>
+    </div>
+</component>
+`)
